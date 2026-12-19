@@ -1,0 +1,10 @@
+# Windows 與 Linux 共用同一份容器原始碼，保留 LF 換行。
+* text=auto
+*.py text eol=lf
+*.yml text eol=lf
+Dockerfile text eol=lf
+.dockerignore text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
